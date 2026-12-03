@@ -1,0 +1,50 @@
+[
+  {
+    "titel": "Basis programmeren",
+    "samenvatting": "Deelopdracht van het vak Basis programmeren.",
+    "afbeelding": "",
+    "alt": "Sfeerbeeld bij de deelopdracht Basis programmeren",
+    "link": "project-basis-programmeren.html",
+    "opleiding": "Programmeren"
+  },
+  {
+    "titel": "Webtechnologie - Een eigen website maken",
+    "samenvatting": "Deelopdracht van het vak Webtechnologie.",
+    "afbeelding": "",
+    "alt": "Sfeerbeeld bij de deelopdracht Webtechnologie layout",
+    "link": "project-webtechnologie-layout.html",
+    "opleiding": "Programmeren"
+  },
+  {
+    "titel": "Deelopdracht Objectgericht programmeren. ",
+    "samenvatting": "",
+    "afbeelding": "",
+    "alt": "Sfeerbeeld bij de OOP-deelopdracht OOP",
+    "link": "project-bibje-oop.html",
+    "opleiding": "Programmeren"
+  },
+  {
+    "titel": "Databanken",
+    "samenvatting": "Deelopdracht van Databanken",
+    "afbeelding": "",
+    "alt": "Sfeerbeeld bij de deelopdracht Databanken",
+    "link": "project-databanken.html",
+    "opleiding": "Programmeren"
+  },
+  {
+    "titel": "Mijn portfoliowebsite",
+    "samenvatting": "De website die je nu bekijkt, gemaakt met HTML, Tailwind en een beetje JavaScript.",
+    "afbeelding": "",
+    "alt": "De startpagina van mijn portfolio",
+    "link": "project-5.html",
+    "opleiding": "Systeem- en Netwerkbeheer"
+  },
+  {
+    "titel": "Back-ups voor een familiebedrijf",
+    "samenvatting": "Een plan om elke nacht automatisch een kopie van alle bestanden te bewaren.",
+    "afbeelding": "",
+    "alt": "Een tekening van een computer, een schijf en een wolk",
+    "link": "project-6.html",
+    "opleiding": "Systeem- en Netwerkbeheer"
+  }
+]
